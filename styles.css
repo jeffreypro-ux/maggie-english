@@ -17,3 +17,131 @@
 .replay-link{background:var(--lime);color:var(--ink)!important;font-weight:800}.replay-link:hover{background:#e5ff85;color:var(--ink)!important}.replay-link span{font-size:13px;margin-left:3px}.replay-compact{display:inline-flex;align-items:center;gap:8px;padding:8px 11px;background:var(--ink);color:white;border-radius:999px;font-size:10px;font-weight:700;margin-top:13px;transition:transform .18s,background .18s}.replay-compact:hover{background:var(--purple);transform:translateY(-1px)}.replay-dot{font-size:8px;color:var(--lime)}.replay-arrow{font-size:13px;color:var(--lime);margin-left:3px}
 +@media(min-width:681px) and (max-width:820px){.topbar{padding-left:20px;padding-right:20px}.brand{gap:8px;font-size:14px}.nav-link{padding:9px 9px;font-size:11px}.main-nav{gap:2px}.topbar-right{font-size:10px;gap:7px}}
 +@media(max-width:680px){.main-nav .replay-link{color:var(--lime)!important;background:#d7fb5712}.replay-compact{margin-top:12px}}
+.completed-lesson{background:#eee8f5;border-color:#ddd1e9}
+.completed-lesson .lesson-tile-top>b,
+.completed-lesson .lesson-state>b{color:var(--purple)}
+
+.lesson-switch-wrap{
+  padding-top:28px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px
+}
+.lesson-switch{
+  display:inline-flex;
+  gap:5px;
+  padding:5px;
+  background:#f0ebf5;
+  border-radius:999px
+}
+.lesson-switch button{
+  border:0;
+  background:transparent;
+  border-radius:999px;
+  padding:10px 15px;
+  font-size:10px;
+  color:#766881;
+  transition:background .18s,color .18s
+}
+.lesson-switch button:hover{background:#fff}
+.lesson-switch button.active{background:var(--ink);color:white}
+.lesson-switch-wrap+.lesson-panel .notes-layout,
+.lesson-switch-wrap+.practice-lesson-panel .practice-wrap{padding-top:30px}
+
+.phrase-list{display:grid;gap:10px;margin:17px 0}
+.phrase-list p{display:grid;gap:3px;margin:0}
+.phrase-list b{font-size:11px;color:#42334e}
+.phrase-list span{font-size:9px;color:#8b7e94}
+.texture-grid{margin-top:17px}
+
+.framework-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  margin-top:20px
+}
+.framework-card{
+  border:1px solid var(--line);
+  border-radius:13px;
+  padding:17px;
+  background:#fff
+}
+.framework-card>span{
+  font:8px var(--mono);
+  letter-spacing:.7px;
+  color:var(--purple)
+}
+.framework-card>b{display:block;font-size:13px;margin:11px 0 8px}
+.framework-card>p{
+  font-size:11px!important;
+  line-height:1.65!important;
+  color:#4f415a!important;
+  margin:0 0 7px
+}
+.framework-card>small{font-size:9px;line-height:1.5;color:#918499}
+.brand-columns h3{line-height:1.5;font-size:14px}
+
+.image-practice-card{grid-column:1/-1}
+.brand-practice-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);
+  gap:20px;
+  align-items:start;
+  margin-top:15px
+}
+.brand-practice-image{margin:0}
+.brand-practice-image img{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:12px;
+  border:1px solid var(--line)
+}
+.brand-practice-image figcaption{
+  font-size:8px;
+  line-height:1.5;
+  color:#998da2;
+  margin-top:7px
+}
+.image-cues{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.image-cues p{
+  background:#f6f1fa;
+  border-radius:9px;
+  padding:10px;
+  margin:0;
+  font-size:9px;
+  line-height:1.6;
+  color:#786a84
+}
+.image-cues b{
+  display:block;
+  font:8px var(--mono);
+  color:var(--purple);
+  margin-bottom:3px
+}
+.image-ending{
+  font-size:10px;
+  line-height:1.65;
+  color:#6f617b;
+  margin:13px 0 0
+}
+.brand-practice-answer textarea{height:132px}
+.practice-switch-wrap{padding-bottom:0}
+
+@media(max-width:680px){
+  .lesson-switch-wrap{
+    align-items:flex-start;
+    flex-direction:column;
+    gap:10px;
+    padding-top:22px
+  }
+  .lesson-switch{display:flex;width:100%;border-radius:14px}
+  .lesson-switch button{flex:1;padding:10px 8px;font-size:9px}
+  .framework-grid{grid-template-columns:1fr}
+  .brand-practice-layout{grid-template-columns:1fr}
+  .brand-practice-answer textarea{height:115px}
+  .image-cues p{font-size:8px}
+  .lesson-switch-wrap+.lesson-panel .notes-layout,
+  .lesson-switch-wrap+.practice-lesson-panel .practice-wrap{padding-top:24px}
+}
