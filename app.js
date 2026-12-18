@@ -1,4 +1,5 @@
 const words = [
+  // 第一课
   {term:'digital marketing',pron:'工作领域',meaning:'数字营销；线上推广',example:'I work in digital marketing for a cosmetics brand.',translation:'我在一个美妆品牌做数字营销。',category:'工作与求职'},
   {term:'I’m still working at the same company',pron:'完整句型',meaning:'我还在同一家公司工作',example:'I’m still working at the same company, but I’m exploring new opportunities.',translation:'我还在同一家公司工作，不过也在了解新的机会。',category:'工作与求职'},
   {term:'work with KOLs',pron:'常用搭配',meaning:'和 KOL 合作',example:'I work with KOLs to promote new products.',translation:'我和 KOL 合作推广新品。',category:'工作与求职'},
@@ -31,99 +32,316 @@ const words = [
   {term:'eventually',pron:'副词',meaning:'最后；最终',example:'Eventually, I got the job offer.',translation:'最后，我拿到了这份工作的 offer。',category:'描述与叙事'},
   {term:'although',pron:'连词',meaning:'尽管；虽然（后面不再加 but）',example:'Although I don’t drink coffee, this one looks delicious.',translation:'虽然我不喝咖啡，但这杯看起来很好喝。',category:'描述与叙事'},
   {term:'constellation',pron:'名词',meaning:'星座',example:'She asked me which constellation I was born under.',translation:'她问我出生时对应的星座是什么。',category:'人物与感受'},
-  {term:'emotion',pron:'名词',meaning:'情绪；情感',example:'The story brought up a lot of emotions.',translation:'这个故事勾起了很多情绪。',category:'人物与感受'}
+  {term:'emotion',pron:'名词',meaning:'情绪；情感',example:'The story brought up a lot of emotions.',translation:'这个故事勾起了很多情绪。',category:'人物与感受'},
+
+  // 第二课：偏好与比较
+  {term:'I’d go with…',pron:'选择句型',meaning:'我会选择……',example:'I’d go with The Ordinary for this campaign.',translation:'这次活动我会选 The Ordinary。',category:'偏好与比较',lesson:2},
+  {term:'What matters most to me is…',pron:'标准句型',meaning:'我最看重的是……',example:'What matters most to me is clear communication.',translation:'我最看重的是清晰沟通。',category:'偏好与比较',lesson:2},
+  {term:'What I like about… is…',pron:'偏好句型',meaning:'我喜欢……的一点是……',example:'What I like about KOL B is her engaging content style.',translation:'我喜欢 KOL B 的一点是她的内容风格很有吸引力。',category:'偏好与比较',lesson:2},
+  {term:'I prefer… because…',pron:'偏好 + 原因',meaning:'我更喜欢……因为……',example:'I prefer this brand because its message is clear.',translation:'我更喜欢这个品牌，因为它的信息很清晰。',category:'偏好与比较',lesson:2},
+  {term:'I’d choose… over…',pron:'比较句型',meaning:'相比……我会选……',example:'I’d choose KOL B over KOL A for this launch.',translation:'这次新品发布，相比 KOL A，我会选 KOL B。',category:'偏好与比较',lesson:2},
+  {term:'What appeals to me is…',pron:'偏好句型',meaning:'最吸引我的是……',example:'What appeals to me is its clear ingredient information.',translation:'最吸引我的是它清晰的成分信息。',category:'偏好与比较',lesson:2},
+  {term:'I’m not a big fan of…',pron:'委婉表达',meaning:'我不是特别喜欢……',example:'I’m not a big fan of overly complicated videos.',translation:'我不太喜欢过于复杂的视频。',category:'偏好与比较',lesson:2},
+  {term:'It doesn’t really work for me.',pron:'委婉表达',meaning:'它不太适合我／对我没什么用',example:'This product doesn’t really work for me.',translation:'这款产品不太适合我。',category:'偏好与比较',lesson:2},
+  {term:'It’s not quite my style.',pron:'委婉表达',meaning:'这不完全是我的风格',example:'The packaging is beautiful, but it’s not quite my style.',translation:'包装很美，但不完全是我的风格。',category:'偏好与比较',lesson:2},
+  {term:'I don’t think it’s the best fit for…',pron:'委婉判断',meaning:'我觉得它不是……的最佳选择',example:'I don’t think it’s the best fit for skincare beginners.',translation:'我觉得它不是护肤新手的最佳选择。',category:'偏好与比较',lesson:2},
+  {term:'I see your point, but…',pron:'回应观点',meaning:'我理解你的看法，不过……',example:'I see your point, but reach matters more at this stage.',translation:'我理解你的看法，但现阶段触达更重要。',category:'偏好与比较',lesson:2},
+  {term:'…matters more than…',pron:'比较句型',meaning:'……比……更重要',example:'For this campaign, reach matters more than technical depth.',translation:'这次活动里，触达比专业深度更重要。',category:'偏好与比较',lesson:2},
+  {term:'It depends on the campaign goal.',pron:'营销口语',meaning:'这取决于活动目标',example:'It depends on the campaign goal and the target audience.',translation:'这取决于活动目标和目标受众。',category:'偏好与比较',lesson:2},
+  {term:'affordable',pron:'形容词',meaning:'价格可负担的；比较有性价比的',example:'Luckin is more affordable than Starbucks.',translation:'瑞幸比星巴克更实惠。',category:'偏好与比较',lesson:2},
+
+  // 第二课：营销与品牌
+  {term:'target audience',pron:'营销名词',meaning:'目标受众',example:'My target audience would be people who are new to skincare.',translation:'我的目标受众是刚接触护肤的人。',category:'营销与品牌',lesson:2},
+  {term:'campaign goal',pron:'营销名词',meaning:'营销活动目标',example:'Our campaign goal is to reach a wider audience.',translation:'我们的活动目标是触达更广泛的受众。',category:'营销与品牌',lesson:2},
+  {term:'content style',pron:'营销名词',meaning:'内容风格',example:'The content style should be simple and educational.',translation:'内容风格应该简洁、有科普性。',category:'营销与品牌',lesson:2},
+  {term:'brand fit',pron:'营销名词',meaning:'品牌契合度',example:'We need to consider brand fit before choosing a KOL.',translation:'选择 KOL 前，我们要考虑品牌契合度。',category:'营销与品牌',lesson:2},
+  {term:'educational campaign',pron:'营销名词',meaning:'科普型营销活动',example:'I’d choose this brand for an educational campaign.',translation:'做科普活动时，我会选这个品牌。',category:'营销与品牌',lesson:2},
+  {term:'reach a wider audience',pron:'营销搭配',meaning:'触达更广泛的受众',example:'KOL B can help us reach a wider audience.',translation:'KOL B 能帮助我们触达更广泛的受众。',category:'营销与品牌',lesson:2},
+  {term:'reach out to someone',pron:'沟通搭配',meaning:'主动联系某人',example:'I’ll reach out to the creator to discuss the campaign.',translation:'我会主动联系这位创作者，讨论这次活动。',category:'营销与品牌',lesson:2},
+  {term:'ingredient',pron:'产品名词',meaning:'成分；原料',example:'The video explains each ingredient in simple language.',translation:'视频用简单的语言解释每种成分。',category:'营销与品牌',lesson:2},
+  {term:'skin barrier',pron:'护肤名词',meaning:'皮肤屏障',example:'A gentle routine can help protect the skin barrier.',translation:'温和的护肤流程有助于保护皮肤屏障。',category:'营销与品牌',lesson:2},
+  {term:'strengthen the skin barrier',pron:'动词搭配',meaning:'强韧皮肤屏障',example:'The campaign explains how to strengthen the skin barrier.',translation:'这次活动讲解如何强韧皮肤屏障。',category:'营销与品牌',lesson:2},
+  {term:'invite consumers',pron:'活动表达',meaning:'邀请消费者',example:'We can invite consumers to share their skincare routines.',translation:'我们可以邀请消费者分享自己的护肤流程。',category:'营销与品牌',lesson:2},
+  {term:'clinical formulations',pron:'品牌表达',meaning:'临床配方；专业配方',example:'The brand is known for its clinical formulations.',translation:'这个品牌以其专业配方而闻名。',category:'营销与品牌',lesson:2},
+
+  // 第二课：质地与感受
+  {term:'skincare routine',pron:'护肤表达',meaning:'护肤流程',example:'She walked us through her skincare routine.',translation:'她向我们展示了自己的护肤流程。',category:'质地与感受',lesson:2},
+  {term:'prep my skin for makeup',pron:'视频表达',meaning:'为化妆做好皮肤准备',example:'I prep my skin for makeup with a light moisturizer.',translation:'我用轻薄的保湿霜做妆前护肤。',category:'质地与感受',lesson:2},
+  {term:'layer products',pron:'护肤搭配',meaning:'分层叠加护肤品',example:'I like to layer products from light to rich textures.',translation:'我喜欢按照从轻透到丰润的质地叠加产品。',category:'质地与感受',lesson:2},
+  {term:'sink into the skin',pron:'护肤搭配',meaning:'被皮肤吸收',example:'The serum sinks into the skin quickly.',translation:'这款精华很快被皮肤吸收。',category:'质地与感受',lesson:2},
+  {term:'dewy',pron:'妆感形容词',meaning:'水润有光泽的',example:'This moisturizer leaves my skin dewy.',translation:'这款保湿霜让我的皮肤看起来水润有光泽。',category:'质地与感受',lesson:2},
+  {term:'glowy',pron:'妆感形容词',meaning:'有光泽的；透亮的',example:'She likes a natural, glowy finish.',translation:'她喜欢自然、有光泽的妆感。',category:'质地与感受',lesson:2},
+  {term:'juicy',pron:'口语形容皮肤',meaning:'饱满水润的',example:'Her skin looks juicy and fresh.',translation:'她的皮肤看起来饱满水润、很清新。',category:'质地与感受',lesson:2},
+  {term:'rich / creamy',pron:'质地形容词',meaning:'丰润的／乳霜般柔滑的',example:'I use a rich, creamy moisturizer in winter.',translation:'冬天我会用丰润柔滑的保湿霜。',category:'质地与感受',lesson:2},
+  {term:'hydrated',pron:'皮肤状态',meaning:'水润的；水分充足的',example:'This toner makes my skin feel hydrated.',translation:'这款爽肤水让我的皮肤感觉水润。',category:'质地与感受',lesson:2},
+  {term:'sheer',pron:'质地／妆感',meaning:'轻透的；不厚重的',example:'I prefer a sheer highlighter for everyday makeup.',translation:'日常妆容我更喜欢轻透的高光。',category:'质地与感受',lesson:2},
+  {term:'sensitive / irritated',pron:'皮肤状态',meaning:'敏感的／受刺激的',example:'My skin can feel sensitive and irritated in winter.',translation:'冬天我的皮肤可能会敏感、受刺激。',category:'质地与感受',lesson:2},
+
+  // 第二课：护肤
+  {term:'cleanser',pron:'护肤 · 名词',meaning:'洁面产品',example:'I use a gentle cleanser every morning.',translation:'我每天早上用温和的洁面产品。',category:'护肤词汇',lesson:2},
+  {term:'toner',pron:'护肤 · 名词',meaning:'爽肤水',example:'I apply toner after cleansing.',translation:'洁面后我会用爽肤水。',category:'护肤词汇',lesson:2},
+  {term:'serum',pron:'护肤 · 名词',meaning:'精华液',example:'This serum has a lightweight texture.',translation:'这款精华质地轻薄。',category:'护肤词汇',lesson:2},
+  {term:'moisturizer',pron:'护肤 · 名词',meaning:'保湿霜；润肤产品',example:'A moisturizer helps keep my skin hydrated.',translation:'保湿霜帮助我的皮肤保持水润。',category:'护肤词汇',lesson:2},
+  {term:'face cream',pron:'护肤 · 名词',meaning:'面霜',example:'I use a richer face cream at night.',translation:'我晚上会用更丰润的面霜。',category:'护肤词汇',lesson:2},
+  {term:'lotion',pron:'护肤 · 名词',meaning:'乳液；润肤露',example:'This lotion feels light on my skin.',translation:'这款乳液涂在皮肤上很轻盈。',category:'护肤词汇',lesson:2},
+  {term:'eye cream',pron:'护肤 · 名词',meaning:'眼霜',example:'She applies eye cream around her eyes.',translation:'她会在眼周涂眼霜。',category:'护肤词汇',lesson:2},
+  {term:'sunscreen',pron:'护肤 · 名词',meaning:'防晒霜',example:'I wear sunscreen when I go outside.',translation:'我出门时会涂防晒霜。',category:'护肤词汇',lesson:2},
+  {term:'face mask',pron:'护肤 · 名词',meaning:'面膜（统称）',example:'I use a face mask once a week.',translation:'我每周敷一次面膜。',category:'护肤词汇',lesson:2},
+  {term:'sheet mask',pron:'护肤 · 名词',meaning:'片状面膜',example:'This sheet mask feels cool and refreshing.',translation:'这片面膜感觉清凉、清爽。',category:'护肤词汇',lesson:2},
+  {term:'exfoliator',pron:'护肤 · 名词',meaning:'去角质产品',example:'I use a gentle exfoliator once a week.',translation:'我每周用一次温和的去角质产品。',category:'护肤词汇',lesson:2},
+  {term:'lip balm',pron:'护肤 · 名词',meaning:'润唇膏',example:'I keep a lip balm in my bag.',translation:'我包里会放一支润唇膏。',category:'护肤词汇',lesson:2},
+  {term:'makeup remover',pron:'护肤 · 名词',meaning:'卸妆产品',example:'Use makeup remover before cleansing your face.',translation:'洁面前先用卸妆产品。',category:'护肤词汇',lesson:2},
+  {term:'cleansing oil',pron:'护肤 · 名词',meaning:'卸妆油',example:'Cleansing oil removes my makeup easily.',translation:'卸妆油能轻松卸掉我的彩妆。',category:'护肤词汇',lesson:2},
+  {term:'micellar water',pron:'护肤 · 名词',meaning:'胶束卸妆水；卸妆水',example:'I use micellar water to remove light makeup.',translation:'我用卸妆水卸淡妆。',category:'护肤词汇',lesson:2},
+
+  // 第二课：彩妆
+  {term:'foundation',pron:'彩妆 · 名词',meaning:'粉底',example:'Foundation is the first step in my base makeup.',translation:'粉底是我底妆的第一步。',category:'彩妆词汇',lesson:2},
+  {term:'concealer',pron:'彩妆 · 名词',meaning:'遮瑕产品',example:'I use concealer under my eyes.',translation:'我会在眼下使用遮瑕。',category:'彩妆词汇',lesson:2},
+  {term:'setting powder',pron:'彩妆 · 名词',meaning:'定妆散粉',example:'Setting powder helps my makeup stay in place.',translation:'定妆散粉帮助妆容更持久。',category:'彩妆词汇',lesson:2},
+  {term:'pressed powder',pron:'彩妆 · 名词',meaning:'粉饼',example:'I carry pressed powder for touch-ups.',translation:'我会带粉饼补妆。',category:'彩妆词汇',lesson:2},
+  {term:'blush',pron:'彩妆 · 名词',meaning:'腮红',example:'A little blush makes my face look fresher.',translation:'一点腮红让我的脸看起来更有气色。',category:'彩妆词汇',lesson:2},
+  {term:'contour',pron:'彩妆 · 名词',meaning:'修容产品；修容',example:'She uses contour to define her cheekbones.',translation:'她用修容突出颧骨轮廓。',category:'彩妆词汇',lesson:2},
+  {term:'highlighter',pron:'彩妆 · 名词',meaning:'高光产品',example:'This highlighter gives my skin a natural glow.',translation:'这款高光让我的皮肤有自然光泽。',category:'彩妆词汇',lesson:2},
+  {term:'eyebrow pencil',pron:'彩妆 · 名词',meaning:'眉笔',example:'I use an eyebrow pencil to fill in my brows.',translation:'我用眉笔填补眉毛。',category:'彩妆词汇',lesson:2},
+  {term:'eyeshadow',pron:'彩妆 · 名词',meaning:'眼影',example:'I prefer neutral eyeshadow for work.',translation:'上班时我更喜欢自然色系的眼影。',category:'彩妆词汇',lesson:2},
+  {term:'eyeliner',pron:'彩妆 · 名词',meaning:'眼线笔；眼线产品',example:'She applies eyeliner along her upper lash line.',translation:'她沿着上睫毛根部画眼线。',category:'彩妆词汇',lesson:2},
+  {term:'mascara',pron:'彩妆 · 名词',meaning:'睫毛膏',example:'Mascara makes my lashes look longer.',translation:'睫毛膏让我的睫毛看起来更长。',category:'彩妆词汇',lesson:2},
+  {term:'lipstick',pron:'彩妆 · 名词',meaning:'口红；唇膏',example:'This lipstick feels creamy and comfortable.',translation:'这支口红质地柔滑，涂着很舒服。',category:'彩妆词汇',lesson:2},
+  {term:'lip gloss',pron:'彩妆 · 名词',meaning:'唇彩；唇蜜',example:'Lip gloss gives my lips a glossy finish.',translation:'唇蜜让我的嘴唇更有光泽。',category:'彩妆词汇',lesson:2},
+  {term:'lip tint',pron:'彩妆 · 名词',meaning:'染唇液；唇釉类显色产品',example:'I use a lip tint for a natural look.',translation:'我用染唇液打造自然妆感。',category:'彩妆词汇',lesson:2},
+  {term:'setting spray',pron:'彩妆 · 名词',meaning:'定妆喷雾',example:'I finish my makeup with setting spray.',translation:'我最后用定妆喷雾完成妆容。',category:'彩妆词汇',lesson:2}
 ];
 
 const readStore = (key, fallback) => {
-  try { const value = localStorage.getItem(`maggie-studio-${key}`); return value === null ? fallback : JSON.parse(value); }
-  catch { return fallback; }
+  try {
+    const value = localStorage.getItem(`maggie-studio-${key}`);
+    return value === null ? fallback : JSON.parse(value);
+  } catch {
+    return fallback;
+  }
 };
-const writeStore = (key, value) => { try { localStorage.setItem(`maggie-studio-${key}`, JSON.stringify(value)); } catch {} };
-const escapeHTML = (value) => String(value).replace(/[&<>"']/g, (ch) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+
+const writeStore = (key, value) => {
+  try {
+    localStorage.setItem(`maggie-studio-${key}`, JSON.stringify(value));
+  } catch {}
+};
+
+const escapeHTML = (value) => String(value).replace(/[&<>"']/g, (ch) => ({
+  '&':'&amp;',
+  '<':'&lt;',
+  '>':'&gt;',
+  '"':'&quot;',
+  "'":'&#39;'
+}[ch]));
 
 let mastered = new Set(readStore('mastered', []));
 let activeFilter = '全部';
 let lessonFilter = 'all';
 let searchTerm = '';
-let selectedMode = 60;
-let timerRemaining = selectedMode;
-let timerInterval = null;
 
 function showPage(name) {
   const valid = ['home','notes','words','practice'].includes(name) ? name : 'home';
+
   document.querySelectorAll('.page').forEach((page) => {
     const visible = page.id === `page-${valid}`;
     page.classList.toggle('is-visible', visible);
     page.hidden = !visible;
   });
-  document.querySelectorAll('.nav-link').forEach((button) => button.classList.toggle('is-active', button.dataset.page === valid));
+
+  document.querySelectorAll('.nav-link').forEach((button) => {
+    button.classList.toggle('is-active', button.dataset.page === valid);
+  });
+
   document.getElementById('mainNav').classList.remove('open');
   document.getElementById('menuToggle').setAttribute('aria-expanded', 'false');
   window.scrollTo({top:0,behavior:'smooth'});
+
   if (valid === 'words') renderWords();
 }
 
-document.querySelectorAll('.nav-link[data-page]').forEach((button) => button.addEventListener('click', () => showPage(button.dataset.page)));
-document.querySelectorAll('[data-go]').forEach((button) => button.addEventListener('click', () => showPage(button.dataset.go)));
-document.querySelectorAll('.brand').forEach((link) => link.addEventListener('click', (event) => { event.preventDefault(); showPage('home'); }));
+const notesCopy = {
+  1: {
+    kicker:'LESSON 01 · DEC 15 · COURSE 01 / 08',
+    intro:'先把意思讲清，再挑重要的细节展开。这套方法可以用在 IELTS、面试和工作沟通里。',
+    replay:'第一课视频回放',
+    badge:'NOTICE<br>THE DETAILS'
+  },
+  2: {
+    kicker:'LESSON 02 · DEC 17 · COURSE 02 / 08',
+    intro:'从 I like 往前走一步：说明你的选择、判断标准、具体依据和取舍，让偏好听起来更专业。',
+    replay:'第二课视频回放',
+    badge:'REASONS<br>THAT LAND'
+  }
+};
+
+function showNotesLesson(number, scroll = false) {
+  const lesson = Number(number) === 1 ? 1 : 2;
+
+  document.querySelectorAll('[data-note-panel]').forEach((panel) => {
+    panel.hidden = Number(panel.dataset.notePanel) !== lesson;
+  });
+
+  document.querySelectorAll('[data-note-lesson]').forEach((button) => {
+    const active = Number(button.dataset.noteLesson) === lesson;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+
+  document.getElementById('notesKicker').textContent = notesCopy[lesson].kicker;
+  document.getElementById('notesIntro').textContent = notesCopy[lesson].intro;
+  document.getElementById('notesReplayText').textContent = notesCopy[lesson].replay;
+  document.getElementById('notesBadge').innerHTML = notesCopy[lesson].badge;
+
+  if (scroll) window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function showPracticeLesson(number, scroll = false) {
+  const lesson = Number(number) === 1 ? 1 : 2;
+
+  document.querySelectorAll('[data-practice-panel]').forEach((panel) => {
+    panel.hidden = Number(panel.dataset.practicePanel) !== lesson;
+  });
+
+  document.querySelectorAll('[data-practice-lesson]').forEach((button) => {
+    const active = Number(button.dataset.practiceLesson) === lesson;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+
+  if (scroll) window.scrollTo({top:0,behavior:'smooth'});
+}
+
+showNotesLesson(2);
+showPracticeLesson(2);
+
+document.querySelectorAll('.nav-link[data-page]').forEach((button) => {
+  button.addEventListener('click', () => showPage(button.dataset.page));
+});
+
+document.querySelectorAll('[data-go]').forEach((button) => {
+  button.addEventListener('click', () => {
+    if (button.dataset.noteOpen) showNotesLesson(button.dataset.noteOpen);
+    showPage(button.dataset.go);
+  });
+});
+
+document.querySelectorAll('[data-note-lesson]').forEach((button) => {
+  button.addEventListener('click', () => showNotesLesson(button.dataset.noteLesson, true));
+});
+
+document.querySelectorAll('[data-practice-lesson]').forEach((button) => {
+  button.addEventListener('click', () => showPracticeLesson(button.dataset.practiceLesson, true));
+});
+
+document.querySelectorAll('.brand').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    event.preventDefault();
+    showPage('home');
+  });
+});
+
 const nav = document.getElementById('mainNav');
+
 document.getElementById('menuToggle').addEventListener('click', (event) => {
   const open = nav.classList.toggle('open');
   event.currentTarget.setAttribute('aria-expanded', String(open));
 });
 
 const wordDeck = document.getElementById('wordDeck');
+
 function renderWords() {
   const filtered = words.filter((item) => {
     const matchesFilter = activeFilter === '全部' || item.category === activeFilter;
     const matchesLesson = lessonFilter === 'all' || (item.lesson || 1) === Number(lessonFilter);
     const query = searchTerm.trim().toLowerCase();
-    const matchesSearch = !query || [item.term,item.pron,item.meaning,item.example,item.translation,item.category].join(' ').toLowerCase().includes(query);
+    const matchesSearch = !query || [
+      item.term,
+      item.pron,
+      item.meaning,
+      item.example,
+      item.translation,
+      item.category
+    ].join(' ').toLowerCase().includes(query);
+
     return matchesFilter && matchesLesson && matchesSearch;
   });
+
   document.getElementById('masteredCount').textContent = mastered.size;
   document.getElementById('totalCount').textContent = words.length;
   document.getElementById('visibleCount').textContent = `${filtered.length} 张卡片`;
   document.getElementById('emptyWords').hidden = filtered.length > 0;
+
   wordDeck.innerHTML = filtered.map((item) => {
     const index = words.indexOf(item);
     const done = mastered.has(index);
-    return `<article class="word-card ${done ? 'mastered' : ''}" data-card="${index}" tabindex="0" aria-label="翻开 ${escapeHTML(item.term)}">
-      <div class="word-front">
-        <div class="word-category"><span>${escapeHTML(item.category.toUpperCase())}</span><span>点开卡片 ↗</span></div>
-        <div class="word-topline"><span class="word-term">${escapeHTML(item.term)}</span><button class="speak-word" data-speak="${escapeHTML(item.term)}" title="听发音" aria-label="听 ${escapeHTML(item.term)} 的发音">◖))</button></div>
-        <div class="word-pron">${escapeHTML(item.pron)}</div>
-        <div class="word-meaning">想一想：这个表达怎么用？</div>
-        <div class="word-bottom"><small>CLICK TO REVEAL</small><button class="know-button" data-mark="${index}"><b>${done?'✓':'○'}</b>${done?'已掌握':'标记掌握'}</button></div>
-      </div>
-      <div class="word-back" hidden>
-        <div class="word-category"><span>${escapeHTML(item.category.toUpperCase())}</span><span>释义与例句</span></div>
-        <div class="word-meaning"><b>${escapeHTML(item.meaning)}</b></div>
-        <div class="word-example"><b>${escapeHTML(item.example)}</b><br>${escapeHTML(item.translation)}</div>
-        <div class="word-bottom"><small>放进你自己的句子里</small><button class="know-button" data-mark="${index}"><b>${done?'✓':'○'}</b>${done?'已掌握':'标记掌握'}</button></div>
-      </div>
-    </article>`;
+
+    return `
+      <article class="word-card ${done ? 'mastered' : ''}" data-card="${index}" tabindex="0" aria-label="翻开 ${escapeHTML(item.term)}">
+        <div class="word-front">
+          <div class="word-category">
+            <span>LESSON ${item.lesson || 1} · ${escapeHTML(item.category)}</span>
+            <span>点开卡片 ↗</span>
+          </div>
+          <div class="word-topline">
+            <span class="word-term">${escapeHTML(item.term)}</span>
+            <button class="speak-word" data-speak="${escapeHTML(item.term)}" aria-label="听 ${escapeHTML(item.term)} 的发音">◖))</button>
+          </div>
+          <div class="word-pron">${escapeHTML(item.pron)}</div>
+          <div class="word-meaning">想一想：这个表达怎么用？</div>
+          <div class="word-bottom">
+            <small>CLICK TO REVEAL</small>
+            <button class="know-button" data-mark="${index}"><b>${done?'✓':'○'}</b>${done?'已掌握':'标记掌握'}</button>
+          </div>
+        </div>
+        <div class="word-back" hidden>
+          <div class="word-category">
+            <span>LESSON ${item.lesson || 1} · ${escapeHTML(item.category)}</span>
+            <span>释义与例句</span>
+          </div>
+          <div class="word-meaning"><b>${escapeHTML(item.meaning)}</b></div>
+          <div class="word-example"><b>${escapeHTML(item.example)}</b><br>${escapeHTML(item.translation)}</div>
+          <div class="word-bottom">
+            <small>放进你自己的句子里</small>
+            <button class="know-button" data-mark="${index}"><b>${done?'✓':'○'}</b>${done?'已掌握':'标记掌握'}</button>
+          </div>
+        </div>
+      </article>`;
   }).join('');
 }
+
 renderWords();
 
-document.getElementById('wordSearch').addEventListener('input', (event) => { searchTerm = event.target.value; renderWords(); });
+document.getElementById('wordSearch').addEventListener('input', (event) => {
+  searchTerm = event.target.value;
+  renderWords();
+});
+
 document.getElementById('wordFilters').addEventListener('click', (event) => {
   const button = event.target.closest('[data-filter]');
   if (!button) return;
+
   activeFilter = button.dataset.filter;
-  document.querySelectorAll('.filter-chip').forEach((chip) => chip.classList.toggle('selected', chip === button));
+  document.querySelectorAll('#wordFilters .filter-chip').forEach((chip) => {
+    chip.classList.toggle('selected', chip === button);
+  });
   renderWords();
 });
+
 document.getElementById('lessonFilters').addEventListener('click', (event) => {
   const button = event.target.closest('[data-lesson-filter]');
   if (!button) return;
+
   lessonFilter = button.dataset.lessonFilter;
-  document.querySelectorAll('#lessonFilters .filter-chip').forEach((chip) => chip.classList.toggle('selected', chip === button));
+  document.querySelectorAll('#lessonFilters .filter-chip').forEach((chip) => {
+    chip.classList.toggle('selected', chip === button);
+  });
   renderWords();
 });
+
 wordDeck.addEventListener('click', (event) => {
   const mark = event.target.closest('[data-mark]');
+
   if (mark) {
     const index = Number(mark.dataset.mark);
     mastered.has(index) ? mastered.delete(index) : mastered.add(index);
@@ -131,26 +349,37 @@ wordDeck.addEventListener('click', (event) => {
     renderWords();
     return;
   }
+
   const speak = event.target.closest('[data-speak]');
+
   if (speak) {
     event.stopPropagation();
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(speak.dataset.speak);
-      utterance.lang = 'en-US'; utterance.rate = .88; window.speechSynthesis.speak(utterance);
+      utterance.lang = 'en-US';
+      utterance.rate = .88;
+      window.speechSynthesis.speak(utterance);
     }
     return;
   }
+
   const card = event.target.closest('[data-card]');
   if (card) flipCard(card);
 });
+
 wordDeck.addEventListener('keydown', (event) => {
-  if ((event.key === 'Enter' || event.key === ' ') && event.target.matches('[data-card]')) { event.preventDefault(); flipCard(event.target); }
+  if ((event.key === 'Enter' || event.key === ' ') && event.target.matches('[data-card]')) {
+    event.preventDefault();
+    flipCard(event.target);
+  }
 });
+
 function flipCard(card) {
   const front = card.querySelector('.word-front');
   const back = card.querySelector('.word-back');
   const flipped = !back.hidden;
+
   front.hidden = !flipped;
   back.hidden = flipped;
   card.classList.toggle('flipped', !flipped);
@@ -158,107 +387,236 @@ function flipCard(card) {
 
 document.addEventListener('keydown', (event) => {
   if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
-    event.preventDefault(); showPage('words'); document.getElementById('wordSearch').focus();
+    event.preventDefault();
+    showPage('words');
+    document.getElementById('wordSearch').focus();
   }
-  if (event.key === 'Escape') { nav.classList.remove('open'); document.getElementById('menuToggle').setAttribute('aria-expanded', 'false'); }
+
+  if (event.key === 'Escape') {
+    nav.classList.remove('open');
+    document.getElementById('menuToggle').setAttribute('aria-expanded', 'false');
+  }
 });
 
 const homework = readStore('homework', []);
+
 document.querySelectorAll('[data-homework]').forEach((check) => {
   check.checked = homework.includes(Number(check.dataset.homework));
+
   check.addEventListener('change', () => {
-    const updated = [...document.querySelectorAll('[data-homework]:checked')].map((input) => Number(input.dataset.homework));
+    const updated = [...document.querySelectorAll('[data-homework]:checked')]
+      .map((input) => Number(input.dataset.homework));
     writeStore('homework', updated);
   });
 });
 
-const choiceOptions = [
-  {text:'I work with KOLs to promote new products.',correct:true},
-  {text:'I work KOLs for promotion new products.',correct:false},
-  {text:'I collaborate to KOLs and check promotion.',correct:false}
-];
-function setupChoice() {
-  const container = document.getElementById('choiceQuestion');
-  const feedback = document.getElementById('choiceFeedback');
-  feedback.textContent = ''; feedback.className = 'feedback';
-  container.innerHTML = choiceOptions.map((option,i) => `<button class="choice-option" data-choice="${i}">${escapeHTML(option.text)}</button>`).join('');
-}
-setupChoice();
-document.getElementById('choiceQuestion').addEventListener('click', (event) => {
-  const optionButton = event.target.closest('[data-choice]'); if (!optionButton) return;
-  const answer = choiceOptions[Number(optionButton.dataset.choice)];
-  document.querySelectorAll('.choice-option').forEach((button) => {
-    button.disabled = true;
-    if (choiceOptions[Number(button.dataset.choice)].correct) button.classList.add('correct');
+function setupChoiceQuiz({question,feedback,reset,options,success,error}) {
+  const container = document.getElementById(question);
+  const feedbackNode = document.getElementById(feedback);
+
+  function resetQuiz() {
+    feedbackNode.textContent = '';
+    feedbackNode.className = 'feedback';
+    container.innerHTML = options.map((option,i) =>
+      `<button class="choice-option" data-choice="${i}">${escapeHTML(option.text)}</button>`
+    ).join('');
+  }
+
+  container.addEventListener('click', (event) => {
+    const optionButton = event.target.closest('[data-choice]');
+    if (!optionButton) return;
+
+    const answer = options[Number(optionButton.dataset.choice)];
+
+    container.querySelectorAll('.choice-option').forEach((button) => {
+      button.disabled = true;
+      if (options[Number(button.dataset.choice)].correct) {
+        button.classList.add('correct');
+      }
+    });
+
+    if (answer.correct) {
+      feedbackNode.textContent = success;
+      feedbackNode.classList.add('good');
+    } else {
+      optionButton.classList.add('wrong');
+      feedbackNode.textContent = error;
+      feedbackNode.classList.add('bad');
+    }
   });
-  const feedback = document.getElementById('choiceFeedback');
-  if (answer.correct) { feedback.textContent = '答对了！work with / collaborate with + 人；promote + 产品。'; feedback.classList.add('good'); }
-  else { optionButton.classList.add('wrong'); feedback.textContent = '再留意动词搭配：work with KOLs，promote new products。'; feedback.classList.add('bad'); }
+
+  document.getElementById(reset).addEventListener('click', resetQuiz);
+  resetQuiz();
+}
+
+setupChoiceQuiz({
+  question:'choiceQuestion',
+  feedback:'choiceFeedback',
+  reset:'resetChoice',
+  options:[
+    {text:'I work with KOLs to promote new products.',correct:true},
+    {text:'I work KOLs for promotion new products.',correct:false},
+    {text:'I collaborate to KOLs and check promotion.',correct:false}
+  ],
+  success:'答对了！work with / collaborate with + 人；promote + 产品。',
+  error:'再留意动词搭配：work with KOLs，promote new products。'
 });
-document.getElementById('resetChoice').addEventListener('click', setupChoice);
+
+setupChoiceQuiz({
+  question:'l2choiceQuestion',
+  feedback:'l2choiceFeedback',
+  reset:'l2resetChoice',
+  options:[
+    {text:'What appears to me is its clear ingredient information.',correct:false},
+    {text:'What appeals to me is its clear ingredient information.',correct:true},
+    {text:'What appeal to me its clear ingredient information.',correct:false}
+  ],
+  success:'答对了！What appeals to me is… = 最吸引我的是……。',
+  error:'再留意 appeal 的形式，以及后面接 is：What appeals to me is…。'
+});
 
 let roadmapMessageTimer;
-document.querySelectorAll('[data-coming]').forEach((button) => button.addEventListener('click', () => {
-  const message = document.getElementById('roadmapMessage');
-  const lessonNumber = button.dataset.coming;
-  message.textContent = `第 ${lessonNumber} 课还没上；课堂笔记、词汇和练习会在课后补进这份课程手册。`;
-  message.classList.add('message-active');
-  clearTimeout(roadmapMessageTimer);
-  roadmapMessageTimer = setTimeout(() => {
-    message.textContent = '课程路线依据第一节课的教学规划；未上课程保留为更新位置。';
-    message.classList.remove('message-active');
-  }, 4200);
-}));
 
-document.getElementById('checkGaps').addEventListener('click', () => {
-  const answers = ['digital marketing','collaborate with','promote'];
-  const selects = [document.getElementById('gap1'),document.getElementById('gap2'),document.getElementById('gap3')];
-  let right = 0;
-  selects.forEach((select,index) => {
-    const correct = select.value === answers[index];
-    select.classList.toggle('correct', correct); select.classList.toggle('wrong', !correct);
-    if (correct) right++;
+document.querySelectorAll('[data-coming]').forEach((button) => {
+  button.addEventListener('click', () => {
+    const message = document.getElementById('roadmapMessage');
+    const lessonNumber = button.dataset.coming;
+
+    message.textContent = `第 ${lessonNumber} 课还没上；课堂笔记、词汇和练习会在课后补进这份课程手册。`;
+    message.classList.add('message-active');
+
+    clearTimeout(roadmapMessageTimer);
+    roadmapMessageTimer = setTimeout(() => {
+      message.textContent = '课程路线依据目前的教学规划；未上课程保留为更新位置。';
+      message.classList.remove('message-active');
+    }, 4200);
   });
-  const feedback = document.getElementById('gapFeedback');
-  feedback.className = `feedback ${right === 3 ? 'good' : 'bad'}`;
-  feedback.textContent = right === 3 ? '完整正确：digital marketing · collaborate with · promote。' : `答对 ${right}/3。试试：digital marketing / collaborate with / promote。`;
 });
 
-function updateTimerDisplay() {
-  const mins = Math.floor(timerRemaining / 60).toString().padStart(2,'0');
-  const secs = (timerRemaining % 60).toString().padStart(2,'0');
-  document.getElementById('timerDisplay').textContent = `${mins}:${secs}`;
+function setupGapQuiz({button,selects,answers,feedback,success}) {
+  document.getElementById(button).addEventListener('click', () => {
+    const nodes = selects.map((id) => document.getElementById(id));
+    let right = 0;
+
+    nodes.forEach((select,index) => {
+      const correct = select.value === answers[index];
+      select.classList.toggle('correct', correct);
+      select.classList.toggle('wrong', !correct);
+      if (correct) right++;
+    });
+
+    const feedbackNode = document.getElementById(feedback);
+    feedbackNode.className = `feedback ${right === answers.length ? 'good' : 'bad'}`;
+    feedbackNode.textContent = right === answers.length
+      ? success
+      : `答对 ${right}/${answers.length}。正确顺序：${answers.join(' / ')}。`;
+  });
 }
-function stopTimer(message) {
-  if (timerInterval) clearInterval(timerInterval);
-  timerInterval = null;
-  document.getElementById('timerStart').innerHTML = '开始计时 <span>▶</span>';
-  if (message) document.getElementById('timerStatus').textContent = message;
-}
-document.querySelectorAll('.timer-mode').forEach((button) => button.addEventListener('click', () => {
-  stopTimer();
-  document.querySelectorAll('.timer-mode').forEach((mode) => mode.classList.toggle('active', mode === button));
-  selectedMode = Number(button.dataset.seconds); timerRemaining = selectedMode; updateTimerDisplay();
-  document.getElementById('timerStatus').textContent = selectedMode === 60 ? '准备一分钟，记关键词，不写完整答案。' : '开始说吧：背景、两个细节、你的感受和原因。';
-}));
-document.getElementById('timerStart').addEventListener('click', () => {
-  if (timerInterval) { stopTimer('计时暂停了。准备好后可以继续。'); return; }
-  if (timerRemaining <= 0) timerRemaining = selectedMode;
-  document.getElementById('timerStart').innerHTML = '暂停计时 <span>Ⅱ</span>';
-  document.getElementById('timerStatus').textContent = selectedMode === 60 ? '准备中：只写关键词，别急着写句子。' : '计时进行中：自然地说完一个小故事。';
-  timerInterval = setInterval(() => {
-    timerRemaining--; updateTimerDisplay();
-    if (timerRemaining <= 0) { stopTimer(selectedMode === 60 ? '准备时间结束。现在切换到“回答 2 分钟”，开始说。' : '练习结束。回想一下：你有没有解释为什么还记得这个人？'); }
-  },1000);
-});
-document.getElementById('timerReset').addEventListener('click', () => { stopTimer('计时已重置。'); timerRemaining = selectedMode; updateTimerDisplay(); });
-updateTimerDisplay();
 
-const sensoryAnswer = document.getElementById('sensoryAnswer');
-sensoryAnswer.value = readStore('sensoryAnswer', '');
-sensoryAnswer.addEventListener('input', () => {
-  writeStore('sensoryAnswer', sensoryAnswer.value);
-  document.getElementById('sensorySaved').textContent = '已保存在此浏览器';
+setupGapQuiz({
+  button:'checkGaps',
+  selects:['gap1','gap2','gap3'],
+  answers:['digital marketing','collaborate with','promote'],
+  feedback:'gapFeedback',
+  success:'完整正确：digital marketing · collaborate with · promote。'
 });
 
-document.querySelectorAll('[data-page]').forEach((button) => button.setAttribute('aria-label', button.textContent.trim()));
+setupGapQuiz({
+  button:'l2checkGaps',
+  selects:['l2gap1','l2gap2','l2gap3'],
+  answers:['I’d go with','What matters most to me is','Although'],
+  feedback:'l2gapFeedback',
+  success:'完整正确：选择 → 标准 → 取舍，这条推荐逻辑已经连起来了。'
+});
+
+document.querySelectorAll('[data-timer]').forEach((root) => {
+  const prepareSeconds = Number(root.dataset.prepare);
+  const speakingSeconds = Number(root.dataset.speaking);
+  const display = root.querySelector('[data-timer-display]');
+  const start = root.querySelector('[data-timer-start]');
+  const reset = root.querySelector('[data-timer-reset]');
+  const status = root.querySelector('[data-timer-status]');
+  const modes = [...root.querySelectorAll('.timer-mode')];
+
+  let selectedMode = prepareSeconds;
+  let timerRemaining = selectedMode;
+  let timerInterval = null;
+
+  function updateDisplay() {
+    const mins = Math.floor(timerRemaining / 60).toString().padStart(2,'0');
+    const secs = (timerRemaining % 60).toString().padStart(2,'0');
+    display.textContent = `${mins}:${secs}`;
+  }
+
+  function stopTimer(message) {
+    if (timerInterval) clearInterval(timerInterval);
+    timerInterval = null;
+    start.innerHTML = '开始计时 <span>▶</span>';
+    if (message) status.textContent = message;
+  }
+
+  modes.forEach((button) => {
+    button.addEventListener('click', () => {
+      stopTimer();
+      modes.forEach((mode) => mode.classList.toggle('active', mode === button));
+      selectedMode = Number(button.dataset.seconds);
+      timerRemaining = selectedMode;
+      updateDisplay();
+
+      status.textContent = selectedMode === prepareSeconds
+        ? `准备 ${prepareSeconds} 秒，只记关键词，不写完整答案。`
+        : `回答 ${speakingSeconds} 秒：选择 → 标准 → 依据 → 取舍。`;
+    });
+  });
+
+  start.addEventListener('click', () => {
+    if (timerInterval) {
+      stopTimer('计时暂停了。准备好后可以继续。');
+      return;
+    }
+
+    if (timerRemaining <= 0) timerRemaining = selectedMode;
+
+    start.innerHTML = '暂停计时 <span>Ⅱ</span>';
+    status.textContent = selectedMode === prepareSeconds
+      ? '准备中：只写关键词，别急着写句子。'
+      : '计时进行中：慢慢说，把理由讲完整。';
+
+    timerInterval = setInterval(() => {
+      timerRemaining--;
+      updateDisplay();
+
+      if (timerRemaining <= 0) {
+        stopTimer(
+          selectedMode === prepareSeconds
+            ? '准备时间结束。切换到回答模式，开始说。'
+            : '练习结束。检查一下：选择、标准、依据和取舍都说到了吗？'
+        );
+      }
+    },1000);
+  });
+
+  reset.addEventListener('click', () => {
+    stopTimer('计时已重置。');
+    timerRemaining = selectedMode;
+    updateDisplay();
+  });
+
+  updateDisplay();
+});
+
+document.querySelectorAll('[data-draft]').forEach((textarea) => {
+  const key = textarea.dataset.storeKey;
+  const saved = document.getElementById(textarea.dataset.saveLabel);
+
+  textarea.value = readStore(key, '');
+
+  textarea.addEventListener('input', () => {
+    writeStore(key, textarea.value);
+    saved.textContent = '已保存在此浏览器';
+  });
+});
+
+document.querySelectorAll('[data-page]').forEach((button) => {
+  button.setAttribute('aria-label', button.textContent.trim());
+});
