@@ -109,7 +109,36 @@ const words = [
   {term:'lipstick',pron:'彩妆 · 名词',meaning:'口红；唇膏',example:'This lipstick feels creamy and comfortable.',translation:'这支口红质地柔滑，涂着很舒服。',category:'彩妆词汇',lesson:2},
   {term:'lip gloss',pron:'彩妆 · 名词',meaning:'唇彩；唇蜜',example:'Lip gloss gives my lips a glossy finish.',translation:'唇蜜让我的嘴唇更有光泽。',category:'彩妆词汇',lesson:2},
   {term:'lip tint',pron:'彩妆 · 名词',meaning:'染唇液；唇釉类显色产品',example:'I use a lip tint for a natural look.',translation:'我用染唇液打造自然妆感。',category:'彩妆词汇',lesson:2},
-  {term:'setting spray',pron:'彩妆 · 名词',meaning:'定妆喷雾',example:'I finish my makeup with setting spray.',translation:'我最后用定妆喷雾完成妆容。',category:'彩妆词汇',lesson:2}
+  {term:'setting spray',pron:'彩妆 · 名词',meaning:'定妆喷雾',example:'I finish my makeup with setting spray.',translation:'我最后用定妆喷雾完成妆容。',category:'彩妆词汇',lesson:2},
+// 第三课：叙事框架
+  {term:'hook',pron:'叙事名词',meaning:'钩子；吸引听众的开头',example:'Every good story starts with a strong hook.',translation:'每个好故事都从一个有力的钩子开始。',category:'叙事框架',lesson:3},
+  {term:'Let me tell you about the time when…',pron:'钩子句型',meaning:'让我告诉你……的那次经历（正式）',example:'Let me tell you about the time when our KOL video got rejected.',translation:'让我告诉你我们的 KOL 视频被驳回的那次经历。',category:'叙事框架',lesson:3},
+  {term:'Did I ever tell you about…?',pron:'钩子句型',meaning:'我跟你讲过……吗？（朋友间，更亲近）',example:'Did I ever tell you about our first livestream campaign?',translation:'我跟你讲过我们第一次直播活动吗？',category:'叙事框架',lesson:3},
+  {term:'setting',pron:'叙事名词',meaning:'背景；开头交代时间事件',example:'Give a one-sentence setting, then get to the point.',translation:'用一句话交代背景，然后进入正题。',category:'叙事框架',lesson:3},
+  {term:'At that time, I was working on…',pron:'背景句型',meaning:'当时，我正在做……',example:'At that time, I was working on a new serum launch.',translation:'当时，我正在做一个新品精华的发布。',category:'叙事框架',lesson:3},
+  {term:'turning point',pron:'叙事名词',meaning:'转折点；故事的拐弯处',example:'The turning point came two days before launch.',translation:'转折点出现在发布前两天。',category:'叙事框架',lesson:3},
+  {term:'Everything was going fine until…',pron:'转折句型',meaning:'一切顺利，直到……',example:'Everything was going fine until the platform rejected our video.',translation:'一切顺利，直到平台驳回了我们的视频。',category:'叙事框架',lesson:3},
+  {term:'that’s when…',pron:'转折句型',meaning:'就在那时……',example:'I checked the data, and that’s when I saw sales had dropped 40%.',translation:'我看了数据，就在那时发现销量跌了 40%。',category:'叙事框架',lesson:3},
+  {term:'close-up',pron:'叙事名词',meaning:'特写；放大一个画面',example:'Add one close-up to make the story vivid.',translation:'加一个特写，让故事生动起来。',category:'叙事框架',lesson:3},
+  {term:'What I remember most vividly is…',pron:'特写句型',meaning:'我记得最生动的是……',example:'What I remember most vividly is our team re-editing at 1 a.m.',translation:'我记得最生动的是我们团队凌晨一点还在改视频。',category:'叙事框架',lesson:3},
+  {term:'I can still picture / hear…',pron:'特写句型',meaning:'我现在还能想象／听到……',example:'I can still hear my manager’s calm voice on the phone.',translation:'我现在还能听到我经理在电话里冷静的声音。',category:'叙事框架',lesson:3},
+  {term:'reflection',pron:'叙事名词',meaning:'感受与反思；故事的收尾',example:'End with a reflection, not just “and then it was over.”',translation:'用一个反思收尾，而不是停在"然后事情就结束了"。',category:'叙事框架',lesson:3},
+  {term:'Looking back, I realized…',pron:'收尾句型',meaning:'回头看，我意识到……',example:'Looking back, I realized we should have checked every claim.',translation:'回头看，我意识到我们本该检查每一条宣称。',category:'叙事框架',lesson:3},
+  {term:'It taught me… / That’s when I learned…',pron:'收尾句型',meaning:'它教会我……／就在那时我学会了……',example:'That’s when I learned to prepare a plan B.',translation:'就在那时我学会了要准备一个备选方案。',category:'叙事框架',lesson:3},
+
+  // 第三课：故事与场景
+  {term:'campaign',pron:'营销名词',meaning:'营销活动；推广项目',example:'Let me tell you about a campaign that almost went wrong.',translation:'让我讲一个差点出问题的活动。',category:'故事与场景',lesson:3},
+  {term:'make the deadline',pron:'动词短语',meaning:'赶上截止日期',example:'Although it was stressful, we made the deadline.',translation:'虽然压力很大，我们还是赶上了截止日期。',category:'故事与场景',lesson:3},
+  {term:'a last-minute change',pron:'名词短语',meaning:'临时变更',example:'Everything was ready until the manager demanded a last-minute change.',translation:'都准备好了，直到经理要求临时变更。',category:'故事与场景',lesson:3},
+  {term:'re-edit the video',pron:'动词短语',meaning:'重新编辑视频',example:'We re-edited the video three times before launch.',translation:'发布前我们把视频重新剪了三遍。',category:'故事与场景',lesson:3},
+  {term:'plan B',pron:'名词',meaning:'备选方案',example:'This experience taught me to always prepare a plan B.',translation:'这次经历教会我要永远准备备选方案。',category:'故事与场景',lesson:3},
+  {term:'confirm the details',pron:'动词短语',meaning:'确认细节',example:'Confirm the details before working with KOLs.',translation:'和 KOL 合作之前先确认细节。',category:'故事与场景',lesson:3},
+  {term:'a claim we missed',pron:'名词短语',meaning:'一条我们漏掉的宣称',example:'The platform rejected the video for a claim we missed.',translation:'平台因为我们漏掉的一条宣称驳回了视频。',category:'故事与场景',lesson:3},
+  {term:'reach the audience',pron:'动词短语',meaning:'触达受众',example:'The video helped us reach a younger audience.',translation:'这条视频帮我们触达了更年轻的受众。',category:'故事与场景',lesson:3},
+  {term:'grow from the experience',pron:'动词短语',meaning:'从经历中成长',example:'Although it was a hard week, I grew a lot from the experience.',translation:'虽然那是艰难的一周，但我从这次经历中成长了很多。',category:'故事与场景',lesson:3},
+  {term:'a chronological list',pron:'名词短语',meaning:'按时间罗列的清单（流水账）',example:'A chronological list is not a story.',translation:'按时间罗列不是讲故事。',category:'故事与场景',lesson:3},
+  {term:'speak in chunks',pron:'口语技巧',meaning:'分块说；三四个词停顿一下',example:'Speak in chunks — pause every three or four words.',translation:'分块说，每三四个词停顿一下。',category:'故事与场景',lesson:3},
+  {term:'convey an emotion',pron:'动词短语',meaning:'传达一种情绪',example:'Before telling a story, decide what emotion you want to convey.',translation:'讲故事之前，先决定你想传达什么情绪。',category:'故事与场景',lesson:3}
 ];
 
 const readStore = (key, fallback) => {
@@ -172,11 +201,17 @@ const notesCopy = {
     intro:'从 I like 往前走一步：说明你的选择、判断标准、具体依据和取舍，让偏好听起来更专业。',
     replay:'第二课视频回放',
     badge:'REASONS<br>THAT LAND'
+  },
+  3: {
+    kicker:'LESSON 03 · DEC 22 · COURSE 03 / 08',
+    intro:'同一个经历，流水账是按时间报流程，故事是有转折、有特写、有感受。五格骨架：Hook → Setting → Turning point → Close-up → Reflection。',
+    replay:'第三课视频回放',
+    badge:'STORIES<br>THAT STICK'
   }
 };
 
 function showNotesLesson(number, scroll = false) {
-  const lesson = Number(number) === 1 ? 1 : 2;
+  const lesson = [1,2,3].includes(Number(number)) ? Number(number) : 3;
 
   document.querySelectorAll('[data-note-panel]').forEach((panel) => {
     panel.hidden = Number(panel.dataset.notePanel) !== lesson;
@@ -197,7 +232,7 @@ function showNotesLesson(number, scroll = false) {
 }
 
 function showPracticeLesson(number, scroll = false) {
-  const lesson = Number(number) === 1 ? 1 : 2;
+  const lesson = [1,2,3].includes(Number(number)) ? Number(number) : 3;
 
   document.querySelectorAll('[data-practice-panel]').forEach((panel) => {
     panel.hidden = Number(panel.dataset.practicePanel) !== lesson;
@@ -212,8 +247,8 @@ function showPracticeLesson(number, scroll = false) {
   if (scroll) window.scrollTo({top:0,behavior:'smooth'});
 }
 
-showNotesLesson(2);
-showPracticeLesson(2);
+showNotesLesson(3);
+showPracticeLesson(3);
 
 document.querySelectorAll('.nav-link[data-page]').forEach((button) => {
   button.addEventListener('click', () => showPage(button.dataset.page));
@@ -473,6 +508,28 @@ setupChoiceQuiz({
   ],
   success:'答对了！What appeals to me is… = 最吸引我的是……。',
   error:'再留意 appeal 的形式，以及后面接 is：What appeals to me is…。'
+});
+
+
+setupChoiceQuiz({
+  question:'l3choiceQuestion',
+  feedback:'l3choiceFeedback',
+  reset:'l3resetChoice',
+  options:[
+    {text:'Last week I did a livestream. First we prepared, then we started…',correct:false},
+    {text:'Did I ever tell you about our first livestream? The first ten minutes were great — until they weren’t.',correct:true},
+    {text:'I am a marketing person. I work in beauty. Last week I had a livestream…',correct:false}
+  ],
+  success:'答对了！钩子要让人停下来听：先抛结果或悬念。',
+  error:'再想想：A 是流水账开头（First… then…），C 从自我介绍讲起，听者已经走神了。'
+});
+
+setupGapQuiz({
+  button:'l3checkGaps',
+  selects:['l3gap1','l3gap2','l3gap3','l3gap4'],
+  answers:['Let me tell you about the time when','until','What I remember most vividly is','a backup plan is always worth preparing'],
+  feedback:'l3gapFeedback',
+  success:'完整正确：钩子 → until 转折 → 特写 → 感受，这个故事站住了。'
 });
 
 let roadmapMessageTimer;
