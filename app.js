@@ -138,7 +138,31 @@ const words = [
   {term:'grow from the experience',pron:'动词短语',meaning:'从经历中成长',example:'Although it was a hard week, I grew a lot from the experience.',translation:'虽然那是艰难的一周，但我从这次经历中成长了很多。',category:'故事与场景',lesson:3},
   {term:'a chronological list',pron:'名词短语',meaning:'按时间罗列的清单（流水账）',example:'A chronological list is not a story.',translation:'按时间罗列不是讲故事。',category:'故事与场景',lesson:3},
   {term:'speak in chunks',pron:'口语技巧',meaning:'分块说；三四个词停顿一下',example:'Speak in chunks — pause every three or four words.',translation:'分块说，每三四个词停顿一下。',category:'故事与场景',lesson:3},
-  {term:'convey an emotion',pron:'动词短语',meaning:'传达一种情绪',example:'Before telling a story, decide what emotion you want to convey.',translation:'讲故事之前，先决定你想传达什么情绪。',category:'故事与场景',lesson:3}
+  {term:'convey an emotion',pron:'动词短语',meaning:'传达一种情绪',example:'Before telling a story, decide what emotion you want to convey.',translation:'讲故事之前，先决定你想传达什么情绪。',category:'故事与场景',lesson:3},
+// 第四课：人物描述
+  {term:'appearance / personality / habit',pron:'人物三要素',meaning:'长相 / 性格 / 习惯爱好',example:'Describe her appearance, personality and habits — one or two details each.',translation:'从长相、性格、习惯三个角度各说一两个细节。',category:'人物描述',lesson:4},
+  {term:'outgoing',pron:'形容词',meaning:'外向的',example:'She’s a very outgoing girl — she loves talking to everyone.',translation:'她是个很外向的女生，喜欢和所有人聊天。',category:'人物描述',lesson:4},
+  {term:'accepting',pron:'形容词',meaning:'接纳的；包容的',example:'She is a really accepting person.',translation:'她是一个很包容的人。',category:'人物描述',lesson:4},
+  {term:'forgiving',pron:'形容词',meaning:'宽恕人的（forgive → forgiving）',example:'My best friend is a really forgiving person.',translation:'我最好的朋友是个很宽容的人。',category:'人物描述',lesson:4},
+  {term:'open-minded',pron:'形容词',meaning:'思想开明的；格局打开的',example:'Being open-minded helps you work with different people.',translation:'开明的心态帮助你与不同的人共事。',category:'人物描述',lesson:4},
+  {term:'tolerant',pron:'形容词 · T-O-L-E-R-A-N-T',meaning:'容忍的；宽容的',example:'A good manager is tolerant of small mistakes.',translation:'好的管理者能容忍小错误。',category:'人物描述',lesson:4},
+  {term:'graduation ceremony',pron:'名词短语',meaning:'毕业典礼',example:'At her graduation ceremony, her friend didn’t give a gift back.',translation:'在她的毕业典礼上，她朋友没有回礼。',category:'人物描述',lesson:4},
+  {term:'quality',pron:'名词',meaning:'品质（讲人只讲一个）',example:'Pick one quality and prove it with one story.',translation:'选一个品质，用一个故事证明。',category:'人物描述',lesson:4},
+  {term:'What I admire most about her is…',pron:'品质句型',meaning:'我最欣赏她的一点是……',example:'What I admire most about her is that she can forgive almost everything.',translation:'我最欣赏她的一点是，她几乎能原谅一切。',category:'人物描述',lesson:4},
+  {term:'almost（≠ always）',pron:'副词',meaning:'几乎、大部分情况下（不要说得太绝对）',example:'She can forgive almost everything, even under hurt.',translation:'她几乎能原谅一切，即使受了伤。',category:'人物描述',lesson:4},
+  {term:'definitely',pron:'副词',meaning:'肯定；一定',example:'She definitely loves traveling around the world.',translation:'她肯定喜欢环游世界。',category:'人物描述',lesson:4},
+
+  // 第四课：观点与情绪
+  {term:'What I’ve learned from her is…',pron:'收尾句型',meaning:'我从她身上学到的是……',example:'What I’ve learned from her is not to count every gift.',translation:'我从她身上学到的是，不要计较每一份礼物。',category:'观点与情绪',lesson:4},
+  {term:'there was a time when…',pron:'时刻句型',meaning:'曾经有一次……（讲事例）',example:'There was a time when she forgave someone who hurt her.',translation:'曾经有一次，她原谅了伤害她的人。',category:'观点与情绪',lesson:4},
+  {term:'less is more',pron:'表达原则',meaning:'少即是多；学会归纳，别铺太长',example:'Long story short — she stayed calm and saved the campaign.',translation:'长话短说——她很冷静，救回了这次活动。',category:'观点与情绪',lesson:4},
+  {term:'unexpectedly / suddenly',pron:'转折副词',meaning:'出乎意料地／突然地（转折点点缀）',example:'Everything was fine until, unexpectedly, the platform rejected the video.',translation:'一切顺利，直到平台出乎意料地驳回了视频。',category:'观点与情绪',lesson:4},
+  {term:'honestly / especially',pron:'点缀副词',meaning:'说实话／尤其（口语点缀，别每句都加）',example:'Honestly, I was terrified. Especially on the subway in Japan.',translation:'说实话，我吓坏了，尤其是在日本的地铁上。',category:'观点与情绪',lesson:4},
+  {term:'awful',pron:'形容词',meaning:'很糟糕的（比 poor 语气强）',example:'It was awful — she prepared gifts for everyone and got nothing back.',translation:'太糟了——她给所有人准备了礼物，却什么都没收到。',category:'观点与情绪',lesson:4},
+  {term:'This sucks.',pron:'俚语 · 慎用',meaning:'这太烂了（对熟人用，正式场合用 terrible）',example:'I told my best friend, "This sucks," and she just laughed.',translation:'我跟闺蜜说"这也太惨了"，她只是笑了。',category:'观点与情绪',lesson:4},
+  {term:'empathy',pron:'名词',meaning:'同理心',example:'He showed real empathy when I made that mistake.',translation:'我犯错时他表现出了真正的同理心。',category:'观点与情绪',lesson:4},
+  {term:'even under hurt',pron:'介词短语',meaning:'即使受了伤也……',example:'She can forgive almost everything, even under hurt.',translation:'即使受了伤，她几乎也能原谅一切。',category:'观点与情绪',lesson:4},
+  {term:'To keep it short…',pron:'归纳句型',meaning:'长话短说……（讲太长时的自救）',example:'To keep it short: she forgave her, and I learned to let things go.',translation:'长话短说：她原谅了对方，我学会了放下。',category:'观点与情绪',lesson:4}
 ];
 
 const readStore = (key, fallback) => {
@@ -207,11 +231,17 @@ const notesCopy = {
     intro:'同一个经历，流水账是按时间报流程，故事是有转折、有特写、有感受。五格骨架：Hook → Setting → Turning point → Close-up → Reflection。',
     replay:'第三课视频回放',
     badge:'STORIES<br>THAT STICK'
+  },
+  4: {
+    kicker:'LESSON 04 · DEC 24 · COURSE 04 / 08',
+    intro:'讲人 = 一个品质 + 一个真实时刻 + 一面另一面 + 学到什么。Less is more：删掉罗列，留下故事。',
+    replay:'第四课视频回放',
+    badge:'PEOPLE<br>WITH STORIES'
   }
 };
 
 function showNotesLesson(number, scroll = false) {
-  const lesson = [1,2,3].includes(Number(number)) ? Number(number) : 3;
+  const lesson = [1,2,3,4].includes(Number(number)) ? Number(number) : 4;
 
   document.querySelectorAll('[data-note-panel]').forEach((panel) => {
     panel.hidden = Number(panel.dataset.notePanel) !== lesson;
@@ -232,7 +262,7 @@ function showNotesLesson(number, scroll = false) {
 }
 
 function showPracticeLesson(number, scroll = false) {
-  const lesson = [1,2,3].includes(Number(number)) ? Number(number) : 3;
+  const lesson = [1,2,3,4].includes(Number(number)) ? Number(number) : 4;
 
   document.querySelectorAll('[data-practice-panel]').forEach((panel) => {
     panel.hidden = Number(panel.dataset.practicePanel) !== lesson;
@@ -247,8 +277,8 @@ function showPracticeLesson(number, scroll = false) {
   if (scroll) window.scrollTo({top:0,behavior:'smooth'});
 }
 
-showNotesLesson(3);
-showPracticeLesson(3);
+showNotesLesson(4);
+showPracticeLesson(4);
 
 document.querySelectorAll('.nav-link[data-page]').forEach((button) => {
   button.addEventListener('click', () => showPage(button.dataset.page));
@@ -530,6 +560,28 @@ setupGapQuiz({
   answers:['Let me tell you about the time when','until','What I remember most vividly is','a backup plan is always worth preparing'],
   feedback:'l3gapFeedback',
   success:'完整正确：钩子 → until 转折 → 特写 → 感受，这个故事站住了。'
+});
+
+
+setupChoiceQuiz({
+  question:'l4choiceQuestion',
+  feedback:'l4choiceFeedback',
+  reset:'l4resetChoice',
+  options:[
+    {text:'She always forgive anyone, even under hurt.',correct:false},
+    {text:'What I admire most about her is that she can forgive almost everything, even under hurt.',correct:true},
+    {text:'She is a forgiving and nice and good person.',correct:false}
+  ],
+  success:'答对了！品质句 = What I admire most about her is… + almost（不说得太绝对）。',
+  error:'再检查：A 缺主句句型且 always 太绝对；C 是形容词罗列。'
+});
+
+setupGapQuiz({
+  button:'l4checkGaps',
+  selects:['l4gap1','l4gap2','l4gap3'],
+  answers:['What I admire most about her is','For example, there was a time when','What I’ve learned from her is'],
+  feedback:'l4gapFeedback',
+  success:'完整正确：品质 → 时刻 → 学到，这个人物立住了。'
 });
 
 let roadmapMessageTimer;
